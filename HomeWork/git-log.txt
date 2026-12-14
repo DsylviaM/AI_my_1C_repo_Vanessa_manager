@@ -1,0 +1,5 @@
+﻿5c648c9 2026-12-14 22:36 feat: цена строки счета из регистра на дату документа
+2b5d3e2 2026-12-14 21:19 test: сценарии цены и суммы строки счета до доработки
+214bef0 2026-12-14 16:28 Adapt the Vanessa skill to this machine's BSP demo and manager base.
+2678ca0 2026-12-14 12:36 unpak VA
+d955666 2026-12-14 09:58 Initial commit
