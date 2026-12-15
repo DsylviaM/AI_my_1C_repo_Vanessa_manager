@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.21">
+	<ConfigVersions>
+		<Metadata name="CommonCommand.ПрисоединенныеФайлы" id="a4c1d2e3-5f60-4171-8e22-b173c08495d9" configVersion="486ed5e0dd274d33c9339b4bb7c21b3f4d1a0da4"/>
+		<Metadata name="CommonModule.ЦеныВСчетеВызовСервера" id="4bc96a78-c5af-43e2-b49d-06a782e35f89" configVersion="7d8280a0050d6cde964294e03514b12a66b620b9"/>
+		<Metadata name="CommonModule.ЦеныВСчетеВызовСервера.Module" id="4bc96a78-c5af-43e2-b49d-06a782e35f89.0" configVersion="acdb32e09da9acaba42bf67b220aa3a88eba30ed"/>
+		<Metadata name="CommonModule.ЦеныВСчетеКлиентСервер" id="5cd07b89-d6b0-44f3-c5ae-17b893f4609a" configVersion="e5ddb80e9886ef15152ba145f1f5d81e757e12d9"/>
+		<Metadata name="CommonModule.ЦеныВСчетеКлиентСервер.Module" id="5cd07b89-d6b0-44f3-c5ae-17b893f4609a.0" configVersion="3da7cb53cf5fddf487b23addcf27c2b3777725e2"/>
+		<Metadata name="Configuration.ЦеныВСчете" id="c3a1e8f0-4d27-4b6a-9c15-8e2f0a6b7d01" configVersion="f6044ce0e9249ae0596a1ec5f3ea3041cda5b7fe"/>
+		<Metadata name="Document._ДемоСчетНаОплатуПокупателю" id="b7e4a1c2-3d58-4f90-8a11-6c2e9b0d4f73" configVersion="826a2c81f936a1112fe65b65d58c01b5cf51b909">
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.Attribute.СуммаВключаетНДС" id="1517a6aa-4d63-4888-83b5-911459a711e7"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.TabularSection.Товары.Attribute.Номенклатура" id="1c23efba-327b-498e-880a-bb7d04fd44c2"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.Attribute.ВалютаДокумента" id="348c3f65-462a-4a5b-89f8-5f66c5e435bc"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.Attribute.Контрагент" id="3ad67024-b794-455d-aa8f-823a6990dbde"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.Attribute.КолонкаПрайсЛиста" id="3cee2d75-1980-4a43-91ec-c7be57e4b2e1"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.Attribute.ВидСкидкиНаценки" id="4d84711a-b75b-41ad-83a5-8924c227c1e8"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.Attribute.ПрайсЛист" id="527f3ab2-9c11-4a8e-a5cc-12acfac1d096"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.Attribute.ДатаОплаты" id="66f8d184-c1f4-4651-b49b-7447c3d24592"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.Attribute.Подразделение" id="673e02af-1a41-4da6-920a-b3e1cf0503ec"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.Attribute.Кратность" id="6c2e9da1-dc52-42fa-b3ce-5685df89995e"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.Attribute.ПроцентОплаты" id="71d8efae-5e46-4943-bff5-3802d3ee5b36"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.TabularSection.Товары.Attribute.Характеристика" id="7283d0c2-bf1f-4d20-aae2-7948b765f321"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.Attribute.СуммаОплаты" id="7334b45f-828a-4c10-9bc8-e686b9de6ffb"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.Attribute.Ответственный" id="78939d1f-9cf3-4589-a666-5be1f62d862a"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.Attribute.Комментарий" id="7cf78b21-9886-4bb2-9167-ee50d583d481"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.TabularSection.Товары.Attribute.Количество" id="980dc562-2f62-491f-941f-efb32ef22157"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.Attribute.Организация" id="c47ab1f7-d625-4062-a9ba-41fb2b861f1c"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.TabularSection.Товары" id="c8f5b2d3-4e69-4051-9b22-7d3fac1e5084"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.Attribute.Курс" id="cdd25992-8a43-4992-bdb2-8038f64b99a9"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.Attribute.Договор" id="d8657e42-e372-4f5c-b5c0-0a9d5a6d40b0"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.TabularSection.Товары.Attribute.Цена" id="d9a6c3e4-5f70-4162-ac33-8e40bd2f6195"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.TabularSection.Товары.Attribute.СуммаНДС" id="e87d82ca-646c-49cd-a572-68019f93093e"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.TabularSection.Товары.Attribute.Сумма" id="eab7d4f5-6081-4273-bd44-9f51ce3072a6"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.Attribute.БанковскийСчет" id="edb58a5b-fc9e-4850-9df3-4aac5e6f4395"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.Attribute.Основание" id="f1b94fb9-267e-4a4a-8377-36da5c46087f"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.Attribute.Партнер" id="f203426b-0845-48e8-bf5b-2407a64d6b5b"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.Attribute.ВалютаВзаиморасчетов" id="f550bb68-aa63-4418-b1a1-c9105a380efd"/>
+			<Metadata name="Document._ДемоСчетНаОплатуПокупателю.TabularSection.Товары.Attribute.Всего" id="fbc8e506-7192-4384-ce55-a062df4183b7"/>
+		</Metadata>
+		<Metadata name="Document._ДемоСчетНаОплатуПокупателю.Form.ФормаДокумента" id="0cd9f617-82a3-4495-df66-b173e05294c8" configVersion="de5d64c625523ece6e770f6c91076c052a724eb0"/>
+		<Metadata name="Document._ДемоСчетНаОплатуПокупателю.Form.ФормаДокумента.Form" id="0cd9f617-82a3-4495-df66-b173e05294c8.0" configVersion="6ab01d3d5a618b86f2b943771bc24c7013a3034a"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

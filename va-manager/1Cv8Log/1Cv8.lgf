@@ -1,0 +1,21 @@
+﻿1CV8LOG(ver 2.0)
+034a1d3e-f86b-48f1-99d7-1084a9f0f154
+
+{1,071523a4-516f-4fce-ba4b-0d11ab7a1893,"",1},
+{2,"it-nbprog1",1},
+{3,"1CV8C",1},
+{4,"_$Session$_.Authentication",1},
+{13,1,1},
+{4,"_$Session$_.Start",2},
+{4,"_$Session$_.ExternalDataProcessorConnectError",3},
+{4,"_$Session$_.ExternalDataProcessorConnect",4},
+{4,"VanessaAutomation.VanessaAutomation.ПараметрЗапуска",5},
+{3,"WebSocket",2},
+{4,"_$Session$_.Finish",6},
+{3,"BackgroundJob",3},
+{4,"VanessaAutomation.ПодключениеКлиентаТестирования",7},
+{4,"VanessaAutomation.СозданиеОбъектаТестируемоеПриложение",8},
+{4,"VanessaAutomation.ЗапуститьСеанс1СБезПоказаЧерногоОкна",9},
+{4,"VanessaAutomation.УстановитьКонектСTestClient",10},
+{4,"VanessaAutomation.ПодключениеTestClient",11},
+{4,"VanessaAutomation.PIDКлиентаТестирования",12}
